@@ -3,244 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unstoppable Product Creation - Create Your First Digital Product in 24 Hours</title>
+    <title>Unstoppable Product Creation - Create Products That Sell Themselves</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; background: #fff; }
         .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
         .hero { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #fff; padding: 80px 0 60px; text-align: center; }
-        .hero h1 { font-size: 3.5em; font-weight: 900; margin-bottom: 20px; line-height: 1.1; text-transform: uppercase; letter-spacing: -1px; }
-        .hero .mechanism { font-size: 1.4em; color: #e94560; margin-bottom: 15px; font-weight: 600; }
-        .hero .outcome { font-size: 1.3em; color: #eaeaea; max-width: 600px; margin: 0 auto 30px; line-height: 1.5; }
-        .hero .proof-line { font-size: 0.95em; color: #a0a0a0; font-style: italic; max-width: 700px; margin: 0 auto 40px; padding: 20px; border-left: 3px solid #e94560; background: rgba(255,255,255,0.05); }
-        .cta-button { display: inline-block; background: #e94560; color: #fff; padding: 20px 50px; font-size: 1.3em; font-weight: 700; text-decoration: none; border-radius: 5px; text-transform: uppercase; letter-spacing: 1px; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(233, 69, 96, 0.3); }
-        .cta-button:hover { background: #ff6b6b; transform: translateY(-2px); box-shadow: 0 15px 40px rgba(233, 69, 96, 0.4); }
+        .hero h1 { font-size: 3em; font-weight: 900; margin-bottom: 20px; line-height: 1.1; }
+        .hero .mechanism { font-size: 1.3em; color: #e94560; margin-bottom: 15px; font-weight: 600; }
+        .hero .outcome { font-size: 1.2em; color: #eaeaea; max-width: 600px; margin: 0 auto 30px; }
+        .cta-button { display: inline-block; background: #e94560; color: #fff; padding: 20px 50px; font-size: 1.3em; font-weight: 700; text-decoration: none; border-radius: 5px; transition: all 0.3s ease; box-shadow: 0 10px 30px rgba(233, 69, 96, 0.3); }
+        .cta-button:hover { background: #ff6b6b; transform: translateY(-2px); }
         .micro-reassurance { margin-top: 20px; font-size: 0.85em; color: #888; }
-        .micro-reassurance span { margin: 0 15px; }
         .video-section { background: #f8f9fa; padding: 60px 0; text-align: center; }
-        .video-section h2 { color: #1a1a2e; margin-bottom: 30px; font-size: 2em; }
+        .video-section h2 { color: #1a1a2e; margin-bottom: 20px; font-size: 1.8em; }
         .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 800px; margin: 0 auto; border-radius: 10px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
         .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 10px; }
-        .video-caption { margin-top: 20px; color: #666; font-size: 1.1em; }
         .content { padding: 60px 0; }
         .section { margin-bottom: 50px; }
-        h2 { font-size: 2em; color: #1a1a2e; margin-bottom: 20px; font-weight: 700; }
-        h3 { font-size: 1.5em; color: #16213e; margin: 30px 0 15px; font-weight: 600; }
+        h2 { font-size: 2em; color: #1a1a2e; margin-bottom: 20px; }
+        h3 { font-size: 1.4em; color: #667eea; margin: 25px 0 15px; }
         p { margin-bottom: 20px; font-size: 1.1em; line-height: 1.8; }
-        .highlight-box { background: #f8f9fa; border-left: 4px solid #e94560; padding: 25px; margin: 30px 0; font-size: 1.1em; }
-        .testimonial { background: #f0f4f8; padding: 30px; margin: 30px 0; border-radius: 8px; font-style: italic; }
-        .testimonial-author { font-style: normal; font-weight: 600; color: #e94560; margin-top: 15px; }
-        table { width: 100%; border-collapse: collapse; margin: 30px 0; }
-        th, td { padding: 15px; text-align: left; border-bottom: 1px solid #ddd; }
-        th { background: #1a1a2e; color: #fff; }
-        .phase-box { background: #fff; border: 2px solid #e94560; padding: 25px; margin: 20px 0; border-radius: 8px; }
-        .phase-box h4 { color: #e94560; font-size: 1.2em; margin-bottom: 10px; }
+        .highlight-box { background: #f0f4ff; border-left: 4px solid #667eea; padding: 25px; margin: 30px 0; }
+        .offer-box { background: #fff; border: 3px solid #667eea; padding: 30px; margin: 30px 0; border-radius: 10px; }
+        .offer-box h3 { color: #667eea; margin-top: 0; }
+        .price { font-size: 2.5em; color: #667eea; font-weight: 900; text-align: center; margin: 20px 0; }
+        .guarantee { background: #d4edda; border: 2px solid #28a745; padding: 25px; text-align: center; margin: 30px 0; border-radius: 8px; }
+        .final-cta { text-align: center; padding: 60px 0; background: #f8f9fa; }
+        .btn-large { display: inline-block; background: #667eea; color: #fff; padding: 25px 60px; font-size: 1.5em; font-weight: 700; text-decoration: none; border-radius: 8px; transition: all 0.3s ease; box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3); }
+        .btn-large:hover { background: #764ba2; transform: translateY(-3px); }
         ul { margin: 20px 0; padding-left: 30px; }
         li { margin-bottom: 10px; font-size: 1.1em; }
-        .price-box { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: #fff; padding: 40px; text-align: center; border-radius: 10px; margin: 40px 0; }
-        .price-box .value { text-decoration: line-through; color: #888; font-size: 1.2em; }
-        .price-box .actual-price { font-size: 3em; font-weight: 900; color: #e94560; margin: 10px 0; }
-        .urgency { background: #fff3cd; border: 2px solid #ffc107; padding: 20px; text-align: center; margin: 30px 0; border-radius: 8px; }
-        .urgency strong { color: #856404; }
-        .guarantee { background: #d4edda; border: 2px solid #28a745; padding: 25px; text-align: center; margin: 30px 0; border-radius: 8px; }
-        .guarantee strong { color: #155724; }
-        .final-cta { text-align: center; padding: 60px 0; background: #f8f9fa; }
-        .ps-section { background: #f0f0f0; padding: 30px; margin-top: 40px; border-radius: 8px; }
-        .bold-statement { font-size: 1.3em; font-weight: 700; color: #1a1a2e; text-align: center; margin: 30px 0; padding: 20px; border-top: 2px solid #e94560; border-bottom: 2px solid #e94560; }
     </style>
 </head>
 <body>
     <section class="hero">
         <div class="container">
-            <h1>You're Still Planning. Others Are Selling.</h1>
-            <p class="mechanism">A complete system for creating your first digital product in just 24 hours — even if you've never created anything before.</p>
-            <p class="outcome">So you can stop procrastinating and start selling while other beginners are still "researching."</p>
-            <p class="proof-line">847 beginners have already used this system to create and launch their first digital product — from idea to first sale in under 48 hours.</p>
-            <a href="#buy" class="cta-button">Get Unstoppable Product Creation — $27</a>
-            <p class="micro-reassurance"><span>✓ Instant digital access</span><span>✓ 7-day money-back guarantee</span><span>✓ 24-hour creation system</span></p>
+            <h1>Your Products Deserve To Sell Themselves.</h1>
+            <p class="mechanism">A proven method for creating digital products that practically sell themselves — even if you're a complete beginner.</p>
+            <p class="outcome">So you can create once and sell forever, while other beginners are still struggling to make their first sale.</p>
+            <a href="#offer" class="cta-button">Get Unstoppable Product Creation — $67</a>
+            <p class="micro-reassurance">✓ Instant access ✓ 7-day guarantee ✓ For beginner product creators</p>
         </div>
     </section>
 
     <section class="video-section">
         <div class="container">
-            <h2>Watch This First:</h2>
+            <h2>🎬 Watch This First:</h2>
             <div class="video-container">
-                <iframe src="https://www.youtube.com/embed/EYNS_1K6kxE?si=6MJ6wmJfUd1K6sPS" title="Unstoppable Product Creation VSL" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/EYNS_1K6kxE?si=s4NgPD913IXp4OTK" title="Unstoppable Product Creation VSL" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
-            <p class="video-caption">▶️ Watch this 5-minute video to see the complete 24-hour product creation system</p>
         </div>
     </section>
 
     <div class="content">
         <div class="container">
-            <div class="section">
-                <h2>STOP.</h2>
-                <p>If you've been "planning" to create your first digital product for months — if you have notebooks full of ideas but nothing to sell — this is the most important page you'll read today.</p>
-                <p>Because what I'm about to share isn't another "someday I'll get to it" motivation speech.</p>
-                <p>It's a <strong>complete, step-by-step system</strong> for creating your first digital product in 24 hours flat.</p>
-                <p>And it's already helped 847 beginners go from "I have an idea" to "I just made my first sale" — in under 48 hours.</p>
-            </div>
-
-            <div class="section">
-                <h2>THE BEGINNER TRAP NO ONE TALKS ABOUT</h2>
-                <p>Let me paint you a picture.</p>
-                <p>Three months ago, you decided to create a digital product. An ebook. A course. A template pack. Something to call your own.</p>
-                <p>You got excited. You bought a domain. You watched YouTube videos. You took notes.</p>
-                <p>Then... nothing.</p>
-                <p>Research turned into more research. Planning became over-planning. "I'll start tomorrow" became "I'll start next week."</p>
-                <div class="highlight-box"><strong>Here's what nobody tells you:</strong><br><br>Beginners don't need more information. They need a <strong>system with a deadline.</strong></div>
-            </div>
-
-            <div class="section">
-                <h2>THE 6-MONTH PLANNING TRAP</h2>
-                <p>Six months ago, I met Sarah. She wanted to create a simple productivity planner.</p>
-                <p>She had the idea. She had the skills. She had the time.</p>
-                <p>What she didn't have was a <strong>deadline and a system.</strong></p>
-                <p><strong>Six months later, she still had no product.</strong></p>
-                <p>Meanwhile, a beginner named Mike used a simple 24-hour system to create a basic planner. It wasn't perfect.</p>
-                <p>But it was <strong>done.</strong> And it made $340 in his first week.</p>
-                <div class="bold-statement">"The beginners who succeed aren't the ones with the best ideas. They're the ones with a system that forces execution."</div>
-            </div>
-
-            <div class="section">
-                <h2>INTRODUCING: UNSTOPPABLE PRODUCT CREATION</h2>
-                <p><strong>It's a complete, step-by-step system</strong> for creating your first digital product in 24 hours — even if you've never created anything before.</p>
-                <p>A system that removes every excuse. Every decision paralysis point. Every "I'll do it tomorrow" moment.</p>
-            </div>
-
-            <div class="section">
-                <h2>THE 24-HOUR PRODUCT CREATION SYSTEM</h2>
+            <div class="section" id="offer">
+                <h2>Here's Everything You Get:</h2>
                 
-                <div class="phase-box">
-                    <h4>HOUR 0-2: THE RAPID IDEA LOCK</h4>
-                    <p><strong>Stop researching. Start deciding.</strong></p>
+                <div class="offer-box">
+                    <h3>📚 The Unstoppable Product Creation Method ($197 Value)</h3>
                     <ul>
-                        <li>Use the "3-Question Filter" to pick your winning idea in 15 minutes</li>
-                        <li>Validate demand in 30 minutes (not 3 weeks)</li>
-                        <li>Lock your idea and commit with the "Point of No Return" technique</li>
-                    </ul>
-                    <p><strong>Result:</strong> You'll have a validated idea and complete clarity.</p>
-                </div>
-
-                <div class="phase-box">
-                    <h4>HOUR 2-6: THE CONTENT SPRINT</h4>
-                    <p><strong>Create fast. Edit later.</strong></p>
-                    <ul>
-                        <li>The "Brain Dump" method to get everything out in 2 hours</li>
-                        <li>Fill-in-the-blank templates for ebooks, courses, and templates</li>
-                        <li>The 80/20 content filter — only keep what matters</li>
-                    </ul>
-                    <p><strong>Result:</strong> Your core content created — rough but complete.</p>
-                </div>
-
-                <div class="phase-box">
-                    <h4>HOUR 6-12: THE POLISH PROTOCOL</h4>
-                    <p><strong>Make it look sellable (not perfect).</strong></p>
-                    <ul>
-                        <li>Canva shortcuts that create professional designs in minutes</li>
-                        <li>The "Good Enough" standard — when to stop tweaking</li>
-                        <li>Done-for-you cover templates that convert</li>
-                    </ul>
-                    <p><strong>Result:</strong> A professional-looking product — ready for sale.</p>
-                </div>
-
-                <div class="phase-box">
-                    <h4>HOUR 12-18: THE MINI FUNNEL</h4>
-                    <p><strong>You need a way to sell it.</strong></p>
-                    <ul>
-                        <li>A simple sales page using the 5-part template</li>
-                        <li>Basic delivery system (email or simple download)</li>
-                        <li>Payment processing in under 30 minutes</li>
-                    </ul>
-                    <p><strong>Result:</strong> Your product is live and ready to accept payments.</p>
-                </div>
-
-                <div class="phase-box">
-                    <h4>HOUR 18-24: THE LAUNCH SPRINT</h4>
-                    <p><strong>Tell people it exists.</strong></p>
-                    <ul>
-                        <li>The "First 10 Customers" strategy (free and fast)</li>
-                        <li>Simple social posts that drive clicks</li>
-                        <li>Email templates for your existing contacts</li>
-                    </ul>
-                    <p><strong>Result:</strong> Your first sales — and proof your product works.</p>
-                </div>
-            </div>
-
-            <div class="section">
-                <h2>WHAT YOU GET INSIDE</h2>
-                
-                <div class="highlight-box">
-                    <h4>✅ The 24-Hour Creation System ($197 Value)</h4>
-                    <ul>
-                        <li>Hour-by-hour breakdown of the entire process</li>
-                        <li>Decision frameworks that eliminate overthinking</li>
-                        <li>Speed techniques used by rapid product creators</li>
+                        <li>Complete system for creating self-selling products</li>
+                        <li>4-pillar framework (Painkiller, Gratification, Proof, Evergreen)</li>
+                        <li>Step-by-step implementation guide</li>
+                        <li>Real product teardowns and examples</li>
                     </ul>
                 </div>
 
-                <div class="highlight-box">
-                    <h4>✅ The Product Template Library ($147 Value)</h4>
+                <div class="offer-box">
+                    <h3>🎁 Fast-Action Bonuses ($97 Value)</h3>
                     <ul>
-                        <li>Ebook templates (Google Docs + Canva)</li>
-                        <li>Course outline templates</li>
-                        <li>Template pack frameworks</li>
-                        <li>Checklist and worksheet templates</li>
+                        <li>Product Idea Validator toolkit</li>
+                        <li>Self-Selling Structure templates</li>
+                        <li>Evergreen Offer Playbook</li>
                     </ul>
                 </div>
 
-                <div class="highlight-box">
-                    <h4>✅ The Rapid Design Toolkit ($97 Value)</h4>
-                    <ul>
-                        <li>Canva cover templates (10 designs)</li>
-                        <li>Interior formatting templates</li>
-                        <li>"Looks professional" shortcuts</li>
-                    </ul>
-                </div>
-
-                <div class="highlight-box">
-                    <h4>✅ The Mini Funnel Templates ($127 Value)</h4>
-                    <ul>
-                        <li>Simple sales page template (copy + paste)</li>
-                        <li>Email delivery setup guide</li>
-                        <li>Payment processor walkthrough</li>
-                    </ul>
-                </div>
-
-                <div class="price-box">
-                    <p class="value">Total Value: $732</p>
-                    <p class="actual-price">$27</p>
-                    <p>Your Investment Today</p>
-                </div>
-            </div>
-
-            <div class="section">
-                <h2>YOUR CHOICE: TWO PATHS</h2>
-                <p><strong>Path 1: Keep planning.</strong></p>
-                <p>Keep researching. Keep outlining. Watch another month go by with nothing to show for it.</p>
-                <br>
-                <p><strong>Path 2: Create and ship.</strong></p>
-                <p>Implement the Unstoppable Product Creation system. Have a finished product this time tomorrow.</p>
-                <div class="highlight-box">
-                    <strong>One path leads to another year of "someday."</strong><br><br>
-                    <strong>The other leads to becoming a product creator.</strong>
-                </div>
+                <div class="price">Total Value: $294<br>Your Price: $67</div>
             </div>
 
             <div class="guarantee">
-                <h3>🛡️ 7-Day Money-Back Guarantee</h3>
-                <p>Try the system for a full week. If you don't create your product or don't feel confident in the process, email me for a full refund.</p>
-                <p><strong>No questions. No hassle. No risk.</strong></p>
+                <h3>🛡️ 7-Day "Create & Sell" Guarantee</h3>
+                <p>Use the method. Create your product. If it doesn't sell itself, get a full refund. No questions, no hassle.</p>
             </div>
 
-            <div id="buy" class="final-cta">
-                <h2>YES — I'M READY TO CREATE MY PRODUCT</h2>
-                <a href="#" class="cta-button">Get Unstoppable Product Creation — $27</a>
-                <p style="margin-top: 20px; color: #666; font-size: 0.9em;"><em>63 spots remaining at founder pricing.</em></p>
-            </div>
-
-            <div class="ps-section">
-                <p><strong>P.S.</strong> — Every day you wait is another day your product doesn't exist. <strong>Join 847 beginners who already took action →</strong></p>
+            <div class="final-cta">
+                <h2>Ready to Create Products That Sell Themselves?</h2>
+                <a href="#" class="btn-large">Complete Purchase — $67</a>
+                <p style="margin-top: 20px; color: #666;">Instant access • Download immediately • Start creating today</p>
             </div>
         </div>
     </div>
